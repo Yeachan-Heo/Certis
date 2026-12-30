@@ -13,4 +13,4 @@
 
 # Community
 - PRs and Issues are welcomed
-- Contact me anytime with questions.
+- Contact me anytime with questions: [contact@layofflabs.com](mailto:contact@layofflabs.com)
